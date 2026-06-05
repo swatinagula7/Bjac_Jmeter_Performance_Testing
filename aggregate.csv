@@ -1,0 +1,14 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+https://member-hotfixqa.barrett-jackson.com/api/v1/Auth/Register,5,3756,3908,3941,4170,4170,3286,4170,0.000%,.42911,0.89,0.22
+https://member-hotfixqa.barrett-jackson.com/api/v1/Auth/User,5,548,538,593,597,597,502,597,0.000%,.60205,0.32,0.92
+Register Flow,5,4304,4443,4501,4708,4708,3883,4708,0.000%,.27985,0.73,0.57
+https://member.api-hotfixqa.barrett-jackson.com/api/v1/Vehicle,5,997,990,1160,1249,1249,719,1249,0.000%,.55797,0.17,3.46
+https://member.api-hotfixqa.barrett-jackson.com/api/v1/Opportunity/Photos/UploadPhotos,5,2977,3021,3120,3209,3209,2742,3209,0.000%,.43178,0.81,25.15
+https://member.api-hotfixqa.barrett-jackson.com/api/v1/Opportunity/Documents/UploadDocuments,5,1340,1350,1370,1372,1372,1292,1372,0.000%,.46633,0.37,6.36
+https://member.api-hotfixqa.barrett-jackson.com/api/v1/Account/Personal,5,6032,6148,6155,6281,6281,5465,6281,0.000%,.34703,0.42,1.59
+https://member.api-hotfixqa.barrett-jackson.com/api/v1/Lookup/ConsignmentSpecialist,5,251,248,258,263,263,243,263,0.000%,.51680,0.33,0.77
+ https://member.api-hotfixqa.barrett-jackson.com/api/v1/Opportunity/Consignment ,5,5423,5538,5586,5613,5613,5052,5613,0.000%,.34471,0.11,1.55
+Vehicle Flow,5,17021,17084,17265,17668,17668,16229,17668,0.000%,.13178,0.68,11.68
+Test,5,21325,21527,21569,22169,22169,20216,22169,0.000%,.10408,0.81,9.44
+Debug Sampler,5,0,1,1,1,1,0,1,0.000%,.52893,2.34,0.00
+TOTAL,60,5331,3209,17265,21148,21569,0,22169,0.000%,1.24888,2.88,28.32
